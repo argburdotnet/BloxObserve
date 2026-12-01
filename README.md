@@ -3,7 +3,11 @@
 # BloxObserve
 a personal project of mine for Roblox asylum or mental hospital roleplays: acts as a clinical rounds tool for Linux to add professionalism to your roleplays
 
-# how to use
+# how to set up (host your own)
 - save the BloxObserve folder to your files and move it to Linux files if necessary
 - open your terminal and paste `cd BloxObserve`
 -  run python3 -m http.server 0000 (REPLACE 0000 WITH YOUR DESIRED PORT NUMBER)
+
+# how to set up (APK)
+- download the APK file from releases
+- install it
